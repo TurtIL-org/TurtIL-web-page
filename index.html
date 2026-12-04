@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>TurtIL Wiki</title>
-  <meta name="description" content="TurtIL project wiki: introduction, about, demo video, feedback and contact." />
+  <meta name="description" content="TurtIL project wiki: introduction, about, demo video, team, feedback and contact." />
   <meta name="theme-color" content="#285414" />
   <link rel="icon" type="image/svg+xml" href="logo.svg" />
 
@@ -37,6 +37,10 @@
     <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
     <symbol id="i-cube" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></symbol>
     <symbol id="i-droplet" viewBox="0 0 24 24"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></symbol>
+    <symbol id="i-thermometer" viewBox="0 0 24 24"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></symbol>
+    <symbol id="i-battery" viewBox="0 0 24 24"><rect x="1" y="6" width="18" height="12" rx="2"/><line x1="23" y1="11" x2="23" y2="13"/><polyline points="11 9 8 12 12 12 9 15"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+    <symbol id="i-flip" viewBox="0 0 24 24"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></symbol>
     <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22 6 12 13 2 6"/></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
     <symbol id="i-arrow-up" viewBox="0 0 24 24"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></symbol>
@@ -59,6 +63,7 @@
         <li><a href="#introduction">Home</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#demo">Demo</a></li>
+        <li><a href="#team">Team</a></li>
         <li><a href="#feedback">Feedback</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -105,10 +110,11 @@
 
         <div class="about-grid">
           <div class="card prose reveal" id="about-text">
-            <p>TurtIL is a machine learning system designed to predict the physicochemical and electrochemical properties of pure ionic liquids. Its purpose is to reduce the time, cost, and energy associated with the research and development of industrial applications by evaluating candidate ionic liquids in just a few seconds.</p>
-            <p> Plans are in place to add predictions for new properties in the future. Some of these include the Electrochemical Stability Window, HOMO/LUMO Energies, Dielectric Constant, Ionization potential, Toxicity, Melting Point, Glass Transition Temperature etc.
-            </p> 
-            <p> TurtIL has evolved into a standalone desktop application featuring a user-friendly interface. The ultimate objective is to provide a fast, scalable computational-screening tool for the design and development of ionic liquids.</p>
+            <p>TurtIL is a machine learning system, designed to predict the physicochemical and electrochemical properties of pure ionic liquids and binary mixtures of ionic liquids with solvents.</p>
+            <p>By evaluating candidate liquids in seconds, TurtIL aims to reduce the time, cost, and energy involved in researching and developing industrial applications. It has evolved into a standalone desktop application with a user-friendly interface, with the goal of providing a fast, scalable tool for computational screening and ionic liquid design.</p>
+            <p>Future updates are planned to add predictions for properties such as relative permittivity, toxicity, thermal stability, glass transition temperature, and market cost. These capabilities will help scientists screen a wide range of ionic liquid combinations and assess their stability, polarizability, environmental footprint, and market value, as well, in seconds.</p>
+            <p>TurtIL&rsquo;s development will also include new algorithms, inverse design of candidate ionic liquids, and comprehensive analytical reports for each screening procedure.</p>
+            <p class="stay-tuned">Stay tuned for updates.</p>
           </div>
 
           <aside class="card infobox reveal" style="--d:.1s" aria-label="TurtIL at a glance">
@@ -117,7 +123,7 @@
               <h3>TurtIL at a glance</h3>
             </div>
             <dl>
-              <div class="row"><dt>Version</dt><dd>0.2.0</dd></div>
+              <div class="row"><dt>Version</dt><dd>0.3.0</dd></div>
               <div class="row"><dt>Status</dt><dd>In development</dd></div>
               <div class="row"><dt>Platform</dt><dd>Windows / Linux</dd></div>
               <div class="row"><dt>License</dt><dd>TBD</dd></div>
@@ -141,18 +147,30 @@
             <h3>Viscosity</h3>
             <p>Resistance to flow.</p>
           </article>
+          <article class="card feature reveal" style="--d:.3s">
+            <div class="hex-icon"><svg class="icon" aria-hidden="true"><use href="#i-thermometer"/></svg></div>
+            <h3>Melting Point</h3>
+            <p>Temperature at which a solid turns liquid.</p>
+          </article>
+          <article class="card feature reveal" style="--d:.4s">
+            <div class="hex-icon"><svg class="icon" aria-hidden="true"><use href="#i-battery"/></svg></div>
+            <h3>Electrochemical Stability Window</h3>
+            <p>Voltage range without oxidation or reduction.</p>
+          </article>
         </div>
       </div>
     </section>
 
     <section class="section section-dark" id="demo" aria-labelledby="demo-title">
-        <div class="container">
+      <div class="container">
         <div class="section-head reveal">
-            <span class="kicker">Demo</span>
-            <h2 id="demo-title">See TurtIL in action</h2>
+          <span class="kicker">Demo</span>
+          <h2 id="demo-title">See TurtIL in action</h2>
         </div>
 
-       <div class="video-frame reveal" id="demo-video-slot">
+        <div class="demo-grid">
+          <div class="video-frame reveal" id="demo-video-slot">
+            <!-- NEW VIDEO: replace the ID "Ve0vlxi_n3o" (previous demo) with the v0.3.0 YouTube video ID -->
             <iframe
                 src="https://www.youtube.com/embed/Ve0vlxi_n3o?si=hHhpwqZooHiZziQr"
                 title="TurtIL Demo"
@@ -161,7 +179,111 @@
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 allowfullscreen>
             </iframe>
+          </div>
+
+          <aside class="release reveal" style="--d:.1s" aria-labelledby="release-title">
+            <span class="release-tag">New release</span>
+            <h3 id="release-title">TurtIL v0.3.0 is ready and running.</h3>
+            <p>This new update features:</p>
+            <ul class="release-list">
+              <li>Prediction of Melting Point and ESW</li>
+              <li>Binary mixture predictions with available 3D plots of each property vs T<sub>K</sub> vs X<sub>solv</sub></li>
+            </ul>
+          </aside>
         </div>
+      </div>
+    </section>
+
+    <section class="section team-section" id="team" aria-labelledby="team-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Team</span>
+          <h2 id="team-title">Meet the team</h2>
+          <p class="section-sub">Select a card to read more.</p>
+        </div>
+
+        <!-- One <li class="member"> block per person. Copy or delete blocks as needed. -->
+        <ul class="team-grid">
+          <li class="member reveal">
+            <div class="flip">
+              <div class="flip-inner">
+                <div class="face face-front">
+                  <div class="hex-icon"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg></div>
+                  <h3 class="member-name">Full Name</h3>
+                  <p class="member-role">Specialization</p>
+                  <p class="member-affil">Affiliations</p>
+                  <span class="flip-hint" aria-hidden="true">About <svg class="icon"><use href="#i-flip"/></svg></span>
+                </div>
+                <div class="face face-back">
+                  <span class="face-label">About</span>
+                  <p>A short paragraph about this team member: their background, research interests and role in TurtIL.</p>
+                  <span class="flip-hint" aria-hidden="true">Back <svg class="icon"><use href="#i-flip"/></svg></span>
+                </div>
+              </div>
+              <button class="flip-btn" type="button" aria-pressed="false"></button>
+            </div>
+          </li>
+
+          <li class="member reveal" style="--d:.1s">
+            <div class="flip">
+              <div class="flip-inner">
+                <div class="face face-front">
+                  <div class="hex-icon"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg></div>
+                  <h3 class="member-name">Full Name</h3>
+                  <p class="member-role">Specialization</p>
+                  <p class="member-affil">Affiliations</p>
+                  <span class="flip-hint" aria-hidden="true">About <svg class="icon"><use href="#i-flip"/></svg></span>
+                </div>
+                <div class="face face-back">
+                  <span class="face-label">About</span>
+                  <p>A short paragraph about this team member: their background, research interests and role in TurtIL.</p>
+                  <span class="flip-hint" aria-hidden="true">Back <svg class="icon"><use href="#i-flip"/></svg></span>
+                </div>
+              </div>
+              <button class="flip-btn" type="button" aria-pressed="false"></button>
+            </div>
+          </li>
+
+          <li class="member reveal" style="--d:.2s">
+            <div class="flip">
+              <div class="flip-inner">
+                <div class="face face-front">
+                  <div class="hex-icon"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg></div>
+                  <h3 class="member-name">Full Name</h3>
+                  <p class="member-role">Specialization</p>
+                  <p class="member-affil">Affiliations</p>
+                  <span class="flip-hint" aria-hidden="true">About <svg class="icon"><use href="#i-flip"/></svg></span>
+                </div>
+                <div class="face face-back">
+                  <span class="face-label">About</span>
+                  <p>A short paragraph about this team member: their background, research interests and role in TurtIL.</p>
+                  <span class="flip-hint" aria-hidden="true">Back <svg class="icon"><use href="#i-flip"/></svg></span>
+                </div>
+              </div>
+              <button class="flip-btn" type="button" aria-pressed="false"></button>
+            </div>
+          </li>
+
+          <li class="member reveal" style="--d:.3s">
+            <div class="flip">
+              <div class="flip-inner">
+                <div class="face face-front">
+                  <div class="hex-icon"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg></div>
+                  <h3 class="member-name">Full Name</h3>
+                  <p class="member-role">Specialization</p>
+                  <p class="member-affil">Affiliations</p>
+                  <span class="flip-hint" aria-hidden="true">About <svg class="icon"><use href="#i-flip"/></svg></span>
+                </div>
+                <div class="face face-back">
+                  <span class="face-label">About</span>
+                  <p>A short paragraph about this team member: their background, research interests and role in TurtIL.</p>
+                  <span class="flip-hint" aria-hidden="true">Back <svg class="icon"><use href="#i-flip"/></svg></span>
+                </div>
+              </div>
+              <button class="flip-btn" type="button" aria-pressed="false"></button>
+            </div>
+          </li>
+        </ul>
       </div>
     </section>
 

@@ -52,6 +52,26 @@
     revealEls.forEach(function (el) { el.classList.add('is-visible'); });
   }
 
+  /* Team cards: click, tap, Enter or Space flips between front and About */
+  document.querySelectorAll('.flip').forEach(function (card) {
+    var button = card.querySelector('.flip-btn');
+    var front = card.querySelector('.face-front');
+    var back = card.querySelector('.face-back');
+    var name = card.querySelector('.member-name').textContent.trim();
+
+    function setFlipped(flipped) {
+      card.classList.toggle('is-flipped', flipped);
+      button.setAttribute('aria-pressed', String(flipped));
+      front.inert = flipped;  /* hide the face turned away from screen readers */
+      back.inert = !flipped;
+    }
+
+    button.setAttribute('aria-label', 'About ' + name);
+    setFlipped(false);
+    button.addEventListener('click', function () { setFlipped(!card.classList.contains('is-flipped')); });
+    button.addEventListener('keydown', function (e) { if (e.key === 'Escape') { setFlipped(false); } });
+  });
+
   /* Footer year */
   var year = String(new Date().getFullYear());
   document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = year; });
