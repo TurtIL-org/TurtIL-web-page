@@ -326,7 +326,15 @@ h3 { letter-spacing: -.01em; }
 /* ---------- Team (two-sided cards) ---------- */
 .team-section { padding-bottom: 0; }
 .section-sub { margin: .9rem 0 0; color: var(--ink-soft); }
-.team-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.25rem; margin: 0; padding: 0; list-style: none; }
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+  max-width: 640px; /* Caps width so 2 cards sit centered; increase if you add a 3rd card */
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
 .member, .flip { display: grid; }
 .flip { position: relative; perspective: 1200px; }
 .flip-inner { display: grid; gap: .75rem; }
